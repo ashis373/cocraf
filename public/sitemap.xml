@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc></url>
+  <url><loc>/platform</loc></url>
+  <url><loc>/platform/authoring</loc></url>
+  <url><loc>/platform/ai-creation</loc></url>
+  <url><loc>/platform/collaboration</loc></url>
+  <url><loc>/platform/publishing</loc></url>
+  <url><loc>/products</loc></url>
+  <url><loc>/products/course-builder</loc></url>
+  <url><loc>/products/quiz-builder</loc></url>
+  <url><loc>/products/interactive-content</loc></url>
+  <url><loc>/products/templates</loc></url>
+  <url><loc>/products/ai-assistant</loc></url>
+  <url><loc>/solutions</loc></url>
+  <url><loc>/solutions/corporate-training</loc></url>
+  <url><loc>/solutions/education</loc></url>
+  <url><loc>/solutions/employee-onboarding</loc></url>
+  <url><loc>/solutions/compliance-training</loc></url>
+  <url><loc>/solutions/customer-education</loc></url>
+  <url><loc>/community</loc></url>
+  <url><loc>/community/stories</loc></url>
+  <url><loc>/community/discussions</loc></url>
+  <url><loc>/resources</loc></url>
+  <url><loc>/resources/help-centre</loc></url>
+  <url><loc>/resources/tutorials</loc></url>
+  <url><loc>/resources/documentation</loc></url>
+  <url><loc>/pricing</loc></url>
+  <url><loc>/pricing/compare</loc></url>
+  <url><loc>/about</loc></url>
+  <url><loc>/contact</loc></url>
+  <url><loc>/blog</loc></url>
+  <url><loc>/faq</loc></url>
+  <url><loc>/privacy</loc></url>
+  <url><loc>/terms</loc></url>
+</urlset>

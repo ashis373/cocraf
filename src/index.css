@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #42BC24;
+  --color-brand-hover: #359E1C;
+  --color-brand-ink: #247812;
+  --color-brand-light: #ECFAE9;
+  --color-navy: #101B35;
+  --color-navy-soft: #182647;
+  --color-slate-body: #55657E;
+  --color-surface: #F7F9FC;
+  --color-border-subtle: #E3E8EF;
+
+  --color-sky-soft: #EDF5FF;
+  --color-sky-ink: #1D4ED8;
+  --color-amber-soft: #FFF7E8;
+  --color-amber-ink: #B45309;
+  --color-violet-soft: #F3F0FF;
+  --color-violet-ink: #6D28D9;
+  --color-teal-soft: #EAFBF8;
+  --color-teal-ink: #0F766E;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FFFFFF;
+    color: #101B35;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.025em;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #42BC24;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle design-tool canvas textures */
+.bg-design-dots {
+  background-image: radial-gradient(rgba(16, 27, 53, 0.11) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.bg-design-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-hero-aura {
+  background:
+    radial-gradient(circle at 82% 24%, rgba(66, 188, 36, 0.18) 0%, transparent 46%),
+    radial-gradient(circle at 68% 72%, rgba(59, 130, 246, 0.13) 0%, transparent 44%),
+    radial-gradient(circle at 12% 18%, rgba(168, 85, 247, 0.06) 0%, transparent 40%),
+    linear-gradient(180deg, #F8FCFA 0%, #FFFFFF 100%);
+}
+
+@keyframes subtleEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-subtle-enter {
+  animation: subtleEnter 320ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-subtle-enter {
+    animation: none;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

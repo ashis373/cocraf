@@ -1,0 +1,6 @@
+{
+  "name": "CoCraf",
+  "description": "Create engaging online learning courses without coding. Design interactive lessons, quizzes, collaborate with teams, and publish responsive eLearning content with CoCraf.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
